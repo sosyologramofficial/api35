@@ -112,7 +112,7 @@ def generate_random_name(length: int = 10) -> str:
 # ==============================================================================
 # Render.com sunucularında IP engeline takılmamak için sadece temp mail isteklerine
 # özel proxy alanı tanımlanmıştır. CyberLink veya görsel istekleri bu proxy'yi KULLANMAZ.
-TEMP_MAIL_PROXY_MODE = 1
+TEMP_MAIL_PROXY_MODE = 0
 
 TEMP_MAIL_PROXY_CONFIG = {
     "http": "http://nrrbciri-1:5cauzsujeluf@p.webshare.io:80",
